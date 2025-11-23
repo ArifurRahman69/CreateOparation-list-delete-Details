@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\views\\studentmanagementcontroller1\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:views\\studentmanagementcontroller1\\studentdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\views\\studentmanagementcontroller1\\studentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:views\\studentmanagementcontroller1\\studentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\controllers\\studentmanagementcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:controllers\\studentmanagementcontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\views\\studentmanagementcontroller1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:views\\studentmanagementcontroller1\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\datamodel\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:datamodel\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\viewmodel\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:viewmodel\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\migrations\\20251021164441_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:migrations\\20251021164441_create.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|c:\\users\\hp\\onedrive\\pictures\\createoparation\u002Blist\u002Bdelete\\createoparation\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD44ACC4-BED8-4EC8-B133-3575810470BB}|CreateOparation.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\StudentDetails.cshtml",
+              "RelativeDocumentMoniker": "Views\\studentManagementController1\\StudentDetails.cshtml",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\StudentDetails.cshtml",
+              "RelativeToolTip": "Views\\studentManagementController1\\StudentDetails.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAACoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T17:02:06.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "studentManagementController1.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Controllers\\studentManagementController1.cs",
+              "RelativeDocumentMoniker": "Controllers\\studentManagementController1.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Controllers\\studentManagementController1.cs",
+              "RelativeToolTip": "Controllers\\studentManagementController1.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwAgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:47:36.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentList.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\StudentList.cshtml",
+              "RelativeDocumentMoniker": "Views\\studentManagementController1\\StudentList.cshtml",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\StudentList.cshtml",
+              "RelativeToolTip": "Views\\studentManagementController1\\StudentList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T07:07:07.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAIBAAAAAAAAAAAAACoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-23T07:35:34.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\studentManagementController1\\Create.cshtml",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Views\\studentManagementController1\\Create.cshtml",
+              "RelativeToolTip": "Views\\studentManagementController1\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T16:59:45.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251021164441_create.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Migrations\\20251021164441_create.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251021164441_create.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Migrations\\20251021164441_create.cs",
+              "RelativeToolTip": "Migrations\\20251021164441_create.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:44:41.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:42:33.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\ViewModel\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModel\\StudentViewModel.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\ViewModel\\StudentViewModel.cs",
+              "RelativeToolTip": "ViewModel\\StudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:41:11.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\DataModel\\Student.cs",
+              "RelativeDocumentMoniker": "DataModel\\Student.cs",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\DataModel\\Student.cs",
+              "RelativeToolTip": "DataModel\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:19:38.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\OneDrive\\Pictures\\CreateOparation\u002Blist\u002Bdelete\\CreateOparation\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T16:14:22.189Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

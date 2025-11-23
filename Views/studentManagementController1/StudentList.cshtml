@@ -1,0 +1,115 @@
+﻿@using CreateOparation.ViewModel
+@model IEnumerable<StudentViewModel>
+@{
+    Layout = "/Views/Shared/_AdminLayout.cshtml";
+
+}
+<table class="table table-bordered table-striped" id="StudentListTable">
+    <thead class="table-danger">
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Email</th>
+            <th>PhoneNumber</th>
+            <th>DOB</th>
+            <th>RollNumber</th>
+            <th>AdmissionDate</th>
+            <th></th>
+
+        </tr>
+    </thead>
+    <tbody>
+
+        @foreach (var item in Model )
+        {
+            <tr>
+                <td>@item.StudentId</td>
+                <td>@item.Name</td>
+                <td>@item.Gender</td>
+                <td>@item.Email</td>
+                <td>@item.PhoneNumber</td>
+                <td>@item.DOB.ToString("yyyy-MMM-dd") </td>
+                <td>@item.RollNumber</td>
+                 
+                <td>@item.AdmissionDate.ToString("yyyy-MMM-dd") </td>
+                 
+                <td>
+                    <div class="justify-content-center d-flex">
+                    <button type="button" class=" btn-primary">Edit</button>
+                    <a href="@Url.Action("StudentDetails","studentManagementController1", new{ id=item.StudentId })" class = "btn btn-info btn-sm">Details</a>
+                        <button type="button" class="btn btn-danger btn-sm btn_dlt " data-id="@item.StudentId">Delete</button>
+                    </div>
+                </td>
+               
+            </tr>
+        }
+
+    </tbody>
+</table>
+
+@section Scripts{
+    <script>
+        $(document).on('click','.btn_dlt',function(){
+
+            var Studentid = $(this).data('id');
+            var row=$(this).closest('tr');
+
+                    Swal.fire({
+          title: "Are you sure?",
+          text: "You won't be able to revert this!",
+          icon: "warning",
+          showCancelButton: true,
+          confirmButtonColor: "#3085d6",
+          cancelButtonColor: "#d33",
+          confirmButtonText: "Yes, delete it!"
+        }).then((result) => {
+          if (result.isConfirmed) {
+
+           
+
+              $.ajax({
+              url:' /studentManagementController1/StudentDelete/' + Studentid ,
+              type: 'POST',
+              success: function( ){
+                  row.remove();
+                  Swal.fire({
+              title: "Deleted!",
+              text: "Your file has been deleted.",
+              icon: "success"
+            });
+              },
+              error:function(){
+                  console.log("Error");
+              }
+
+
+              
+              });
+
+             
+          }
+        });
+        });
+    </script>
+
+
+    <script>
+         $(document).ready(
+
+         function(){
+
+               $("#StudentListTable").DataTable({
+                     dom:"Bfrtip",
+
+          buttons: ["copy", "csv", "excel", "pdf", "print"],
+           responsive: true,
+        });
+        });
+         
+                
+
+    </script>
+
+}
+         

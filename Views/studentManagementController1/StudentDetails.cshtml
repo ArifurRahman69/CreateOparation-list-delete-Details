@@ -1,0 +1,45 @@
+﻿@model StudentViewModel
+@using CreateOparation.ViewModel
+ @{
+    Layout = "/Views/Shared/_AdminLayout.cshtml";
+
+}
+
+ <div class="card card-info col-md-6 mx-auto mt-5 ">
+     <div class="card-header">
+         <h3 class="card-title"> Student Details</h3>
+     </div>
+    <div class="card-body">
+     <dl class="row">
+        <dt class="col-sm-4" >ID</dt>
+        <dd class="col-sm-8">@Model.StudentId</dd>
+
+        <dt class="col-sm-4" >Name</dt>
+        <dd class="col-sm-8">@Model.Name</dd>
+
+        <dt class="col-sm-4" >Gender</dt>
+        <dd class="col-sm-8">@Model.Gender</dd>
+
+        <dt class="col-sm-4" >PhoneNumber</dt>
+        <dd class="col-sm-8">@Model.PhoneNumber</dd>
+
+        <dt class="col-sm-4" >Email</dt>
+        <dd class="col-sm-8">@Model.Email</dd>
+
+        <dt class="col-sm-4" >RollNumber</dt>
+        <dd class="col-sm-8">@Model.RollNumber</dd>
+
+        <dt class="col-sm-4" >DOB</dt>
+        <dd class="col-sm-8">@Model.DOB.ToString("yyyy-MMMM-dd")</dd>
+
+          <dt class="col-sm-4" >AdmissionDate</dt>
+        <dd class="col-sm-8">@Model.AdmissionDate.ToString("yyyy-MMMM-dd")</dd>
+
+       
+      </dl>
+
+    </div>
+          <div class="card-footer">
+          <a href="/studentManagementController1/StudentList" class="btn btn-secondary btn-sm">Back to student List </a>    
+          </div>
+ </div>
